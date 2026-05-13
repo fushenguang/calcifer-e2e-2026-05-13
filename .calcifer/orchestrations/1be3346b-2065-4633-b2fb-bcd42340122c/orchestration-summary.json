@@ -1,0 +1,17 @@
+{
+  "orchestrationId": "1be3346b-2065-4633-b2fb-bcd42340122c",
+  "projectUuid": "019e1f37-9047-706c-a399-e572726920b4",
+  "startedAt": "2026-05-13T03:24:23.612Z",
+  "endedAt": "2026-05-13T03:24:23.612Z",
+  "status": "escalated",
+  "documents_written": [],
+  "changes_generated": [],
+  "findings_opened": [
+    {
+      "id": "escalated-module-1-module-1-core-evaluator",
+      "status": "open"
+    }
+  ],
+  "skills_hit_or_created": [],
+  "memories_updated": []
+}
